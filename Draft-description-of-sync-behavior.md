@@ -1,6 +1,10 @@
 The `dlx-dl-sync` script compares records between central DB and DL. Any records, within a given search criteria, that are different in DL from central DB get updated in DL. Any records that are not found in DL (new records) are exported as a whole.
 
-At this time, the script runs automatically every ten minutes for bibs and auths each. Out of an abundance of caution, it checks all records modified in the previous 24 hours. The script checks if the last update has been indexed in DL yet by searching for the updated DL record's 005 field (the DL 005 field gets updated with a timestamp when the record is updated in DL, but the record is not searchable until the DL search indexes have processed the updates).
+At this time, the script runs automatically every ten minutes for bibs and auths each. Out of an abundance of caution, it checks all records modified in the previous 24 hours. Records count as modified if any metadata or files linked to the record have been updated.
+
+The script checks if the last update has been indexed in DL yet by searching for the updated DL record's 005 field (the DL 005 field gets updated with a timestamp when the record is updated in DL, but the record is not searchable until the DL search indexes have processed the updates).
+
+
 
 #### Fields skipped/not compared
 * 035, 909, 949, 998
