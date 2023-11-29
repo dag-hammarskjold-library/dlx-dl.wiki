@@ -4,6 +4,7 @@ At this time, the script runs automatically every ten minutes for bibs and auths
 
 The script checks if the last update has been indexed in DL yet by searching for the updated DL record's 005 field (the DL 005 field gets updated with a timestamp when the record is updated in DL, but the record is not searchable until the DL search indexes have processed the updates).
 
+[There is a dashboard hosted by AWS to monitor the exports.](https://cloudwatch.amazonaws.com/dashboard.html?dashboard=Lambda-UNDL&context=eyJSIjoidXMtZWFzdC0xIiwiRCI6ImN3LWRiLTk1MDIzNjUzNzk0OSIsIlUiOiJ1cy1lYXN0LTFfb256a1pUMmphIiwiQyI6IjZycXFqbm1mZzc2c3RyZzc3ZTZiZW1pbmZzIiwiSSI6InVzLWVhc3QtMTozNGVhYTA4ZS1lMjRkLTRlOGYtYmNjZS03NDI2YmI2Y2U4NzEiLCJPIjoiYXJuOmF3czppYW06Ojk1MDIzNjUzNzk0OTpyb2xlL3NlcnZpY2Utcm9sZS9DbG91ZFdhdGNoRGFzaGJvYXJkLVB1YmxpYy1SZWFkT25seVdpdGhMb2dzLUxhbWJkYS1VTkRMLUQ5WFdVVVFDIiwiTSI6IlB1YmxpYyJ9) AWS Lambda is the cloud environment where the sync is run. 
 
 
 #### Fields skipped/not compared
